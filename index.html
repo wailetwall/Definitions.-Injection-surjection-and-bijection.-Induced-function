@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Инъекция, сюръекция и биекция</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Определения. Инъекция, сюръекция и биекция</h1>
+        <p>Проект по дискретной математике</p>
+    </header>
+
+    <main>
+        <section class="card">
+            <h2>Что такое функция?</h2>
+            <p>
+                Функция — это правило, по которому каждому элементу одного множества
+                соответствует элемент другого множества.
+            </p>
+        </section>
+
+        <section class="card">
+            <h2>Инъекция</h2>
+            <p>
+                Инъективная функция — функция, при которой разные элементы
+                переходят в разные значения.
+            </p>
+
+            <div class="example">
+                <h3>Пример:</h3>
+                <p>A = {1,2,3}</p>
+                <p>B = {a,b,c,d}</p>
+                <p>1 → a</p>
+                <p>2 → b</p>
+                <p>3 → c</p>
+            </div>
+        </section>
+
+        <section class="card">
+            <h2>Сюръекция</h2>
+            <p>
+                Сюръективная функция — функция, при которой каждый элемент
+                второго множества имеет хотя бы один прообраз.
+            </p>
+
+            <div class="example">
+                <h3>Пример:</h3>
+                <p>A = {1,2,3}</p>
+                <p>B = {a,b}</p>
+                <p>1 → a</p>
+                <p>2 → b</p>
+                <p>3 → b</p>
+            </div>
+        </section>
+
+        <section class="card">
+            <h2>Биекция</h2>
+            <p>
+                Биективная функция одновременно является инъекцией и сюръекцией.
+            </p>
+
+            <div class="example">
+                <h3>Пример:</h3>
+                <p>A = {1,2,3}</p>
+                <p>B = {a,b,c}</p>
+                <p>1 → a</p>
+                <p>2 → b</p>
+                <p>3 → c</p>
+            </div>
+        </section>
+
+        <section class="card">
+            <h2>Индуцированная функция</h2>
+            <p>
+                Индуцированная функция — функция, которая создаётся на основе
+                другой функции между подмножествами.
+            </p>
+        </section>
+
+        <section class="card test">
+            <h2>Мини-тест</h2>
+
+            <p>Какая функция одновременно является инъекцией и сюръекцией?</p>
+
+            <button onclick="checkAnswer('Инъекция')">Инъекция</button>
+            <button onclick="checkAnswer('Сюръекция')">Сюръекция</button>
+            <button onclick="checkAnswer('Биекция')">Биекция</button>
+
+            <h3 id="result"></h3>
+        </section>
+    </main>
+
+    <footer>
+        <p>Выполнила: Садыкова Ирода</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
